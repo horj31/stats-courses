@@ -88,7 +88,11 @@ export default defineConfig({
   },
 
   themeConfig: {
-    nav: [{ text: '4ST102', link: '/4st102/' }],
+    nav: [
+      { text: '4ST102', link: '/4st102/' },
+      // Links to files (not pages) don't get the base path added automatically.
+      { text: 'Vzorce (PDF)', link: `${BASE}4st102/4ST102_vzorce.pdf`, target: '_blank' }
+    ],
 
     sidebar: {
       '/4st102/': sidebarFor('4st102', '4ST102 Úvod do statistiky')

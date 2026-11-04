@@ -1,0 +1,226 @@
+% 4ST102 – Úvod do statistiky: přehled povolených vzorců (verze 3)
+% Překlad: pdflatex (babel czech, lmodern)
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[czech]{babel}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage[a4paper,margin=2.3cm,top=1.8cm,bottom=1.8cm]{geometry}
+\usepackage{parskip}
+\usepackage{titlesec}
+
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.4em}{0.5em}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{1.0em}{0.3em}
+\pagestyle{plain}
+
+% pomocná makra
+\newcommand{\xb}{\bar{x}}
+\newcommand{\yb}{\bar{y}}
+\newcommand{\blok}[1]{\par\medskip\noindent{\large$\blacktriangleright$ \textbf{#1}}\par\smallskip}
+
+\begin{document}
+
+\begin{center}
+{\large 4ST102 -- Úvod do statistiky}\\[4pt]
+{\LARGE\bfseries Přehled povolených vzorců}\\[6pt]
+\rule{\textwidth}{0.4pt}
+\end{center}
+
+\subsection*{Tabulka četností}
+
+Pro hodnoty $x_i$, $i = 1, 2, \dots, k$, s~absolutními četnostmi $n_i$ platí:
+\[
+p_i = \frac{n_i}{n} \qquad
+\sum_{i=1}^{k} n_i = n \qquad
+\sum_{i=1}^{k} p_i = 1
+\]
+Kumulativní absolutní a relativní četnosti:
+\[
+N_i = \sum_{l=1}^{i} n_l \qquad
+F_i = \sum_{l=1}^{i} p_l = \frac{N_i}{n} \qquad
+N_k = n,\quad F_k = 1
+\]
+Při intervalovém třídění je $x_i$ střed $i$-tého intervalu.
+
+\section{Průměry}
+
+\subsection*{Aritmetický průměr}
+
+Prostý aritmetický průměr ($i = 1, 2, \dots, n$):
+\[
+\xb = \frac{\displaystyle\sum_{i=1}^{n} x_i}{n}
+\]
+Vážený aritmetický průměr:
+\[
+\xb = \frac{\displaystyle\sum_{i=1}^{k} n_i x_i}{n}
+\qquad\qquad
+\xb = \sum_{i=1}^{k} p_i x_i
+\]
+
+\subsection*{Harmonický průměr \quad ($x_i > 0$)}
+
+Prostý a vážený harmonický průměr:
+\[
+\xb_H = \frac{n}{\displaystyle\sum_{i=1}^{n} \frac{1}{x_i}}
+\qquad\qquad
+\xb_H = \frac{n}{\displaystyle\sum_{i=1}^{k} \frac{n_i}{x_i}}
+\qquad\qquad
+\xb_H = \frac{1}{\displaystyle\sum_{i=1}^{k} \frac{p_i}{x_i}}
+\]
+
+\subsection*{Geometrický průměr \quad ($x_i > 0$)}
+
+Prostý geometrický průměr:
+\[
+\xb_G = \sqrt[n]{\prod_{i=1}^{n} x_i} = \sqrt[n]{x_1 \cdot x_2 \cdots x_n}
+\]
+Vážený geometrický průměr:
+\[
+\xb_G = \sqrt[n]{\prod_{i=1}^{k} x_i^{\,n_i}} = \sqrt[n]{x_1^{\,n_1} \cdot x_2^{\,n_2} \cdots x_k^{\,n_k}}
+\qquad\qquad
+\xb_G = \prod_{i=1}^{k} x_i^{\,p_i}
+\]
+
+\newpage
+\section{Míry variability}
+
+\subsection*{Rozpětí a mezikvartilové rozpětí}
+\[
+R = x_{\max} - x_{\min} \qquad\qquad \mathit{IQR} = Q_3 - Q_1 = x_{0{,}75} - x_{0{,}25}
+\]
+
+\subsection*{Rozptyl}
+
+Prostý tvar rozptylu a jeho výpočetní tvar:
+\[
+s^2 = \frac{\displaystyle\sum_{i=1}^{n} (x_i - \xb)^2}{n}
+\qquad\qquad
+s^2 = \overline{x^2} - \xb^{\,2}, \quad \text{kde } \overline{x^2} = \frac{1}{n}\sum_{i=1}^{n} x_i^2
+\]
+Vážený tvar rozptylu:
+\[
+s^2 = \frac{\displaystyle\sum_{i=1}^{k} n_i (x_i - \xb)^2}{n}
+\qquad\qquad
+s^2 = \sum_{i=1}^{k} p_i (x_i - \xb)^2
+\qquad\qquad
+s^2 = \sum_{i=1}^{k} p_i x_i^2 - \xb^{\,2}
+\]
+
+\subsection*{Směrodatná odchylka}
+\[
+s = \sqrt{s^2}
+\]
+
+\subsection*{Variační koeficient}
+\[
+V_x = \frac{s}{\xb} \cdot 100\ \% \qquad \xb > 0
+\]
+
+\subsection*{Rozklad rozptylu}
+
+Soubor je rozdělen do $k$ skupin; skupina $j$ má rozsah $n_j$, podíl $p_j = n_j / n$, průměr $\xb_j$ a rozptyl $s_j^2$. Celkový rozptyl je součtem vnitroskupinového a meziskupinového rozptylu:
+\[
+s^2 = \overline{s^2} + s_{\xb}^2
+= \frac{\displaystyle\sum_{j=1}^{k} n_j s_j^2}{n}
++ \frac{\displaystyle\sum_{j=1}^{k} n_j (\xb_j - \xb)^2}{n}
+\]
+\[
+s^2 = \overline{s^2} + s_{\xb}^2
+= \sum_{j=1}^{k} p_j s_j^2 + \sum_{j=1}^{k} p_j (\xb_j - \xb)^2
+\]
+
+\newpage
+\section{Závislost dvou proměnných}
+
+\blok{Dvě kvalitativní proměnné}
+
+\subsection*{Kontingenční tabulka ($r \times s$)}
+
+Marginální absolutní četnosti:
+\[
+n_{i\cdot} = \sum_{j=1}^{s} n_{ij} \qquad\qquad n_{\cdot j} = \sum_{i=1}^{r} n_{ij}
+\]
+Očekávané četnosti:
+\[
+e_{ij} = \frac{n_{i\cdot} \cdot n_{\cdot j}}{n}
+\]
+
+\subsection*{Koeficienty kontingence}
+\[
+\chi^2 = \sum_{i=1}^{r} \sum_{j=1}^{s} \frac{(n_{ij} - e_{ij})^2}{e_{ij}}
+\qquad\qquad m = \min(r, s)
+\]
+Pearsonův koeficient kontingence $C$:
+\[
+C = \sqrt{\frac{\chi^2}{n + \chi^2}} \in \left\langle 0;\ \sqrt{\frac{m-1}{m}}\,\right)
+\]
+Cramérovo $V$:
+\[
+V = \sqrt{\frac{\chi^2}{n\,(m-1)}} \in \langle 0;\ 1 \rangle
+\]
+
+\blok{Dvě ordinální proměnné}
+
+\subsection*{Kendallův koeficient pořadové korelace}
+\[
+\tau = \frac{C - D}{\binom{n}{2}} = \frac{C - D}{\dfrac{n(n-1)}{2}},
+\]
+kde $C$ je počet konkordantních (souhlasných) dvojic a $D$ počet diskordantních (nesouhlasných) dvojic.
+
+\blok{Kvantitativní proměnná rozdělená do skupin podle kvalitativní proměnné}
+
+\subsection*{Poměr determinace}
+\[
+P^2 = \frac{s_{\xb}^2}{s^2} \in \langle 0;\ 1 \rangle
+\qquad \text{(meziskupinový rozptyl / celkový rozptyl, viz \textbf{Rozklad rozptylu})}
+\]
+
+\newpage
+\blok{Dvě kvantitativní proměnné}
+
+\subsection*{Kovariance}
+\[
+s_{xy} = \frac{1}{n}\sum_{i=1}^{n} (x_i - \xb)(y_i - \yb) = \overline{xy} - \xb \cdot \yb,
+\qquad \text{kde } \overline{xy} = \frac{1}{n}\sum_{i=1}^{n} x_i y_i
+\]
+
+\subsection*{Pearsonův korelační koeficient}
+\[
+r_{yx} = r_{xy} = \frac{s_{xy}}{s_x s_y}
+= \frac{\overline{xy} - \xb \cdot \yb}{\sqrt{\left(\overline{x^2} - \xb^{\,2}\right)\left(\overline{y^2} - \yb^{\,2}\right)}}
+\in \langle -1;\ 1 \rangle
+\]
+
+\subsection*{Spearmanův koeficient pořadové korelace}
+\[
+\rho = 1 - \frac{6 \displaystyle\sum_{i=1}^{n} d_i^2}{n\,(n^2 - 1)},
+\qquad d_i = \text{pořadí } x_i - \text{pořadí } y_i
+\]
+Vzorec platí, nejsou-li v~datech shodné hodnoty. Při shodách se shodným hodnotám přiřadí průměrné pořadí a $\rho$ se vypočte jako Pearsonův korelační koeficient z~pořadí proměnných $x_i$ a $y_i$.
+
+\section{Regresní přímka}
+
+\subsection*{Rovnice regresní přímky}
+\[
+Y = b_0 + b_1 x \qquad\qquad \hat{y} = \hat{\beta}_0 + \hat{\beta}_1 x
+\]
+Reziduum:
+\[
+e_i = y_i - b_0 - b_1 x_i = y_i - Y_i = y_i - \hat{y}_i
+\]
+
+\subsection*{Odhad regresních koeficientů}
+
+Odhad směrnice regresní přímky:
+\[
+\hat{\beta}_1 = b_1 = b_{yx} = \frac{s_{xy}}{s_x^2} = \frac{\overline{xy} - \xb \cdot \yb}{\overline{x^2} - \xb^{\,2}}
+\]
+Odhad úrovňové konstanty:
+\[
+\hat{\beta}_0 = b_0 = \yb - b_{yx}\,\xb
+\]
+
+\end{document}

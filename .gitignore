@@ -229,6 +229,9 @@ docs/.vitepress/dist/
 docs/.vitepress/cache/
 docs/.vitepress/.temp/
 
+# LaTeX build output (the published PDF lives in docs/public/)
+latex/build/
+
 # OS / editors
 .DS_Store
 Thumbs.db

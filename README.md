@@ -9,8 +9,10 @@ https://horj31.github.io/stats-courses/
 docs/
   index.md                 Home page: list of courses
   4st102/                  4ST102 Úvod do statistiky: one Markdown file per weekly chapter
+  public/                  Files published as they are, e.g. public/4st102/4ST102_vzorce.pdf
   .vitepress/config.mjs    Site title, navigation, sidebar (built automatically), Czech labels
   .vitepress/theme/        Colours and CSS
+latex/                     LaTeX sources, e.g. the 4ST102 formula sheet
 .github/workflows/deploy.yml   Builds and publishes the site on every push to main
 .vscode/extensions.json        Extensions VS Code offers to install
 ```
@@ -37,6 +39,18 @@ Shortcuts below are for Windows and Linux. On a Mac, use **Cmd** instead of **Ct
 1. Create a folder such as `docs/4st201/` with an `index.md` landing page and numbered chapters.
 2. In `docs/.vitepress/config.mjs`, add a nav item `{ text: '4ST201', link: '/4st201/' }` and a sidebar entry `'/4st201/': sidebarFor('4st201', '4ST201 Course name')`.
 3. Add the course to the list in `docs/index.md`.
+
+## Update the formula sheet
+
+The 4ST102 formula sheet (allowed at tests) is written in LaTeX in `latex/4ST102_vzorce.tex`. Use the same notation as the course texts. After editing, rebuild the PDF and copy it to the site:
+
+```bash
+cd latex
+latexmk -pdf -outdir=build 4ST102_vzorce.tex
+cp build/4ST102_vzorce.pdf ../docs/public/4st102/4ST102_vzorce.pdf
+```
+
+The link `/4st102/4ST102_vzorce.pdf` (top navigation and the course page) stays the same, so don't put a version number in the file name.
 
 ## Everyday work
 

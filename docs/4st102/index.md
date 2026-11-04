@@ -23,6 +23,8 @@ Pro úspěšné absolvování kurzu je nutné absolvovat dva testy se stejnou v�
 1. **Průběžný test** – bude se psát během cvičení v průběhu semestru, přičemž konkrétní termín bude upřesněn vaším cvičícím. Obsahem testu bude průřez probrané látky ze všech cvičení, která proběhla před datem testu.
 2. **Zkouškový test** – bude se psát během předem stanovených termínů v průběhu zkouškového období (prosinec nebo leden). V průběhu semestru budete vyzváni k registraci v InSIS. Obsahem testu budou otázky z probrané látky v průběhu celého semestru, a to jak teoretické, tak výpočetní.
 
+U testů je povolen oficiální přehled vzorců ([PDF](/4st102/4ST102_vzorce.pdf)).
+
 ### Hodnocení
 
 Hodnocení se řídí následujícím klíčem:
