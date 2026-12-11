@@ -4,8 +4,6 @@ chapter: 3. Popis jedné proměnné
 
 # Procvičování ke kapitole 3
 
-Značení: $P^2 = s_{\bar{x}}^2 / s^2$ je poměr determinace ([kap. 3.5](/4st102/03-5-rozklad-rozptylu)).
-
 ## 3.1 Četnosti a tabulky četností
 
 Otázky a příklady ke [kap. 3.1](/4st102/03-1-tabulky-cetnosti).

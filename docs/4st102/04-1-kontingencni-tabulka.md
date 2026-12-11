@@ -42,6 +42,8 @@ Totéž políčko tabulky, 55 žen s vysokoškolsky vzdělanými rodiči, lze p�
 
 Záměna významu řádkových a sloupcových procent patří k nejčastějším chybám při interpretaci dat.
 
+Rozdíl dvou procentních podílů se udává v **procentních bodech**: 54,9 % u studentů proti 46,6 % u studentek je rozdíl 8,3 p. b. V procentech se vyjadřuje jejich poměr: $54{,}9 / 46{,}6 \approx 1{,}18$, tedy o 18 % více.
+
 ## Míra závislosti v kontingenční tabulce
 
 V kontingenční tabulce s $r$ řádky a $s$ sloupci (v [Tab. 4.1](#tab-4-1) je $r = 2$ a $s = 3$) jsou **očekávané četnosti** při nezávislosti

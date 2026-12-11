@@ -41,6 +41,7 @@ $C$ je počet souhlasných a $D$ počet nesouhlasných dvojic pozorování; dvoj
 | kvantitativní × kvantitativní, lineární vztah | Pearsonův koeficient $r_{xy}$ |
 | kvantitativní × kvantitativní, monotónní vztah nebo odlehlé hodnoty | Spearmanův $\rho$, Kendallův $\tau$ |
 | ordinální × ordinální, ordinální × kvantitativní | Spearmanův $\rho$, Kendallův $\tau$ |
+| nominální × kvantitativní | poměr determinace $P^2$ ([kap. 3.5](/4st102/03-5-rozklad-rozptylu)) |
 | nominální × nominální | $\chi^2$, Cramérovo $V$ ([kap. 4.1](/4st102/04-1-kontingencni-tabulka)) |
 
-Změřená závislost sama o sobě neprokazuje příčinný vztah mezi proměnnými.
+Změřená závislost neprokazuje příčinný vztah: může ji vyvolat třetí proměnná působící na obě, příčinnost může být obrácená, nebo jde o náhodu či společný trend v čase (**zdánlivá korelace**).

@@ -28,7 +28,7 @@ Používá se pro poměrové ukazatele (rychlost v km/h, cena v Kč/kg), mají-l
 
 $$\bar{x}_G = \sqrt[n]{k_1 \cdot k_2 \cdots k_n}, \qquad \text{vážený: } \bar{x}_G = \left(\prod_{i=1}^{k} k_i^{w_i}\right)^{1/\sum w_i}$$
 
-Používá se pro průměrování koeficientů růstu $k_t$ (růst o 7 % odpovídá $k_t = 1{,}07$). Průměrné tempo růstu je $\bar{x}_G - 1$. Ve vážené verzi jsou vahami délky období. Jsou-li známy jen počáteční hodnota $y_0$ a koncová hodnota $y_n$, platí $\bar{x}_G = \sqrt[n]{y_n / y_0}$.
+Používá se pro průměrování koeficientů růstu $k_t$ (růst o 7 % odpovídá $k_t = 1{,}07$). Průměrný relativní přírůstek je $\bar{x}_G - 1$. Ve vážené verzi jsou vahami délky období. Jsou-li známy jen počáteční hodnota $y_0$ a koncová hodnota $y_n$, platí $\bar{x}_G = \sqrt[n]{y_n / y_0}$.
 
 Pro kladné hodnoty vždy platí $\bar{x}_H \le \bar{x}_G \le \bar{x}$; rovnost nastává, jen jsou-li všechny hodnoty stejné.
 
@@ -37,6 +37,8 @@ Pro kladné hodnoty vždy platí $\bar{x}_H \le \bar{x}_G \le \bar{x}$; rovnost 
 $$\tilde{x} = x_{\left(\frac{n+1}{2}\right)} \ \text{ pro liché } n, \qquad \tilde{x} = \frac{x_{(n/2)} + x_{(n/2+1)}}{2} \ \text{ pro sudé } n$$
 
 Prostřední hodnota seřazeného souboru: polovina hodnot leží pod mediánem, polovina nad ním. Medián je odolný vůči extrémním hodnotám. U ordinální proměnné je mediánem první hodnota, u níž kumulativní relativní četnost dosáhne 50 %.
+
+Rozdělení je **zešikmené doprava**, má-li delší chvost směrem k vysokým hodnotám; průměr je pak zpravidla vyšší než medián (mzdy, výdaje). U **zešikmení doleva** bývá průměr nižší než medián, u souměrného rozdělení se přibližně shodují.
 
 ## Kvantily
 

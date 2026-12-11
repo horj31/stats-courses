@@ -19,3 +19,11 @@ Text obsahuje tato témata:
 - **Průměrování časových řad** – aritmetický průměr pro intervalové řady, prostý a vážený chronologický průměr pro okamžikové řady.
 - **Míry dynamiky** – absolutní přírůstky, koeficienty růstu (včetně meziročních), relativní přírůstky a jejich průměry.
 - **Dekompozice časových řad** – trend, sezónní, cyklická a náhodná složka, aditivní a multiplikativní model, vyrovnání klouzavými průměry a očištění od sezónních vlivů.
+
+## Doplnění k textu
+
+**Tempo růstu** je koeficient růstu vyjádřený v procentech; **relativní přírůstek** je koeficient růstu minus jedna.
+
+Je-li sezónní výkyv stálý v jednotkách, je model aditivní a sezónní složka (v textu „sezónní faktor“) se od hodnoty odečítá. Je-li stálý v procentech, je model multiplikativní: **sezónní index** je průměrný podíl hodnoty období a průměru jeho roku (průměr indexů je 1) a hodnota se jím dělí. Očištěná řada stále obsahuje náhodnou složku, není to tedy trend.
+
+U řady s trendem průměr ani histogram hodnot typickou úroveň nepopisují; popisné charakteristiky se počítají z přírůstků, u cen z relativních přírůstků (výnosností).

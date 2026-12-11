@@ -36,6 +36,6 @@ Celkový rozptyl je součtem vnitroskupinového a meziskupinového rozptylu. Rov
 
 Podíl
 
-$$\frac{s_{\bar{x}}^2}{s^2}$$
+$$P^2 = \frac{s_{\bar{x}}^2}{s^2}$$
 
-udává, jaká část celkové variability je vysvětlena příslušností ke skupině. Blíží-li se 0, skupiny se svou úrovní prakticky neliší; blíží-li se 1, variabilita uvnitř skupin je zanedbatelná proti rozdílům mezi nimi.
+se nazývá **poměr determinace** a udává, jaká část celkové variability je vysvětlena příslušností ke skupině. Blíží-li se 0, skupiny se svou úrovní prakticky neliší; blíží-li se 1, variabilita uvnitř skupin je zanedbatelná proti rozdílům mezi nimi.

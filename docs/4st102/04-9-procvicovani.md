@@ -4,7 +4,7 @@ chapter: 4. Závislost dvou proměnných
 
 # Procvičování ke kapitole 4
 
-Značení: $G$ je statistika $\chi^2$, $r_s$ Spearmanův koeficient $\rho$ a $P^2 = s_{\bar{x}}^2 / s^2$ poměr determinace ([kap. 3.5](/4st102/03-5-rozklad-rozptylu)).
+Značení: $G$ je statistika $\chi^2$ a $r_s$ Spearmanův koeficient $\rho$.
 
 ## 4.1 Závislost kvalitativních proměnných: kontingenční tabulka
 

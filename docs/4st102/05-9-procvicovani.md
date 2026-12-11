@@ -66,8 +66,8 @@ Průměrný měsíční počet cestujících letecké společnosti v jednotlivý
 **Obrázek P5.3** Měsíční počet cestujících v letech 1949–1960 (A) a průměrná měsíční teplota v Praze-Klementinu v letech 2011–2020 (B). {#obr-p5-3}
 
 - **a)** Popište řadu A: jak se vyvíjí dlouhodobě, co se v ní pravidelně opakuje a jak se mění velikost výkyvů.
-- **b)** V roce 1949 letělo v červenci 148 tis. a v listopadu 104 tis. cestujících. V roce 1960 to bylo v červenci 622 tis. a v listopadu 390 tis. Pro oba roky spočítejte rozdíl a podíl červencové a listopadové hodnoty. Který model řadě odpovídá?
-- **c)** Který model odpovídá řadě B? Zdůvodněte podle grafu.
+- **b)** V roce 1949 letělo v červenci 148 tis. a v listopadu 104 tis. cestujících. V roce 1960 to bylo v červenci 622 tis. a v listopadu 390 tis. Pro oba roky spočítejte rozdíl a podíl červencové a listopadové hodnoty. Odpovídá řadě aditivní, nebo multiplikativní model?
+- **c)** Odpovídá řadě B aditivní, nebo multiplikativní model? Zdůvodněte podle grafu.
 
 ### P5.4 Klouzavé průměry
 
@@ -131,6 +131,8 @@ Korelační koeficient obou řad je 0,992. Korelace výdajů s letopočtem je 0,
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Průměrná teplota (°C) | 9,68 | 10,05 | 10,40 | 10,84 | 11,19 | 12,07 |
 | Počet tropických dnů | 91 | 63 | 89 | 114 | 163 | 204 |
+
+<small>Tropický den je den s maximální teplotou vzduchu 30 °C a vyšší.</small>
 
 - **a)** Co ukazuje klouzavý průměr, co z ročních hodnot není vidět? Proč nezačíná rokem 1775 a nekončí rokem 2021?
 - **b)** Spočítejte průměrný absolutní přírůstek teploty za desetiletí.
