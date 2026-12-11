@@ -12,6 +12,7 @@ Kapitoly sledují pořadí přednášek a navazují na sebe, proto je čtěte po
 
 - Kapitolu k právě probírané látce si přečtěte v souvislosti s přednáškou a vraťte se k ní při přípravě na cvičení.
 - Pojmy z prvních týdnů se v dalších kapitolách opakovaně používají – pokud vám něco není jasné, vraťte se o kapitolu zpět.
+- Na konci každé kapitoly je stránka **Procvičování** s teoretickými otázkami a příklady, které vycházejí ze cvičení.
 - Narazíte na překlep nebo nejasné vysvětlení? Dole na každé stránce je odkaz **Navrhnout úpravu na GitHubu**.
 
 Začněte [kapitolou 1](/4st102/01-od-informace-k-datum), nebo si kapitolu vyberte v postranním panelu (na mobilu pod tlačítkem **Nabídka**).

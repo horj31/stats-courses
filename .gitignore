@@ -232,6 +232,10 @@ docs/.vitepress/.temp/
 # LaTeX build output (the published PDF lives in docs/public/)
 latex/build/
 
+# Source sets of exercises (assignments, answer keys, scripts). Only the
+# converted assignments in docs/ are published.
+Priklady/
+
 # OS / editors
 .DS_Store
 Thumbs.db
