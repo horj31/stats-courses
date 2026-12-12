@@ -183,7 +183,7 @@ Otázky a příklady ke [kap. 3.4](/4st102/03-4-miry-variability).
 
 **T3.19** Proč se riziko investice měří směrodatnou odchylkou výnosů?
 
-**T3.20** K čemu slouží variační koeficient? Uveďte dvě situace, ve kterých nedává smysl.
+**T3.20** K čemu slouží variační koeficient? Uveďte dvě situace, ve kterých je jeho použití sporné.
 
 **T3.21** Proměnná nabývá jen kladných hodnot. Co se stane s jejím průměrem, směrodatnou odchylkou a variačním koeficientem, když: a) ke všem hodnotám přičteme stejnou kladnou konstantu, b) všechny hodnoty vynásobíme stejnou kladnou konstantou?
 
@@ -211,19 +211,19 @@ Dva útočníci odehráli každý 30 zápasů. Graf ukazuje, v kolika zápasech 
 
 ### P3.12 Výnos a riziko
 
-Denní výnosnosti tří investic v letech 2019–2025 (1&nbsp;759 obchodních dnů):
+Denní výnosnosti tří investic v letech 2019–2025 (1&nbsp;760 obchodních dnů, tedy 1&nbsp;759 výnosností):
 
 | | Coca-Cola | NVIDIA | Bitcoin |
 | :--- | ---: | ---: | ---: |
 | Průměrná denní výnosnost | 0,043 % | 0,281 % | 0,255 % |
 | Směrodatná odchylka | 1,25 % | 3,25 % | 3,94 % |
 
-<small>Zdroj: finance.yahoo.com, denní uzavírací ceny; sešit k časovým řadám, list „KO_NVDA_BTC“.</small>
+<small>Zdroj: finance.yahoo.com, denní uzavírací ceny upravené o štěpení akcií a dividendy; sešit k časovým řadám, list „KO_NVDA_BTC“.</small>
 
 - **a)** Která investice byla nejrizikovější a podle čeho to poznáte?
-- **b)** Spočítejte variační koeficient všech tří investic. Která podle něj vychází jako „nejproměnlivější“? Proč je tento závěr nesmyslný?
+- **b)** Spočítejte variační koeficient všech tří investic. Která ho má nejvyšší? Kolísá její výnosnost nejvíc? Co tedy variační koeficient v tomto případě vyjadřuje?
 - **c)** Porovnejte NVIDIA a Bitcoin z pohledu výnosu a rizika.
-- **d)** Kterou investici by si podle těchto čísel vybral investor, který se bojí rizika? Co z tabulky nelze vyvodit?
+- **d)** Která investice měla nejnižší riziko měřené směrodatnou odchylkou a která nejnižší riziko na jednotku výnosu? Co z tabulky nelze vyvodit?
 
 ### P3.13 Dvě akcie se stejným průměrem
 
@@ -231,7 +231,7 @@ Akcie Klidná a.&nbsp;s. a Divoká a.&nbsp;s. měly za deset let stejný průmě
 
 - **a)** Jak je možné, že při stejném průměrném výnosu skončily investice tak rozdílně?
 - **b)** O kolik procent ročně průměrně rostla hodnota každé z obou investic?
-- **c)** Která akcie byla rizikovější a o kolik?
+- **c)** Která akcie byla rizikovější a kolikrát?
 
 ### P3.14 Variační koeficient u teploty
 

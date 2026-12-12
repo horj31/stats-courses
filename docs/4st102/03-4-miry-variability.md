@@ -28,7 +28,7 @@ kde $\bar{x}$ je vážený aritmetický průměr.
 
 $$V_x = \frac{s}{\bar{x}} \cdot 100\ \%$$
 
-Směrodatná odchylka vyjádřená v procentech průměru. Umožňuje srovnat variabilitu proměnných s různými jednotkami nebo různou úrovní. Má smysl jen pro proměnné s přirozenou nulou a kladným průměrem, který není blízký nule.
+Směrodatná odchylka vyjádřená v procentech průměru. Umožňuje srovnat variabilitu proměnných s různými jednotkami nebo různou úrovní. Má smysl jen pro proměnné s přirozenou nulou a kladným průměrem. Je-li průměr blízký nule, vychází koeficient velmi vysoký a silně závisí na malých změnách průměru; u výnosů investic se čte jako riziko na jednotku výnosu.
 
 Přičteme-li ke všem hodnotám konstantu, průměr se o ni posune, rozptyl a směrodatná odchylka se nezmění. Vynásobíme-li je kladnou konstantou, průměr i směrodatná odchylka se jí vynásobí, rozptyl se vynásobí jejím čtvercem a variační koeficient se nezmění.
 
